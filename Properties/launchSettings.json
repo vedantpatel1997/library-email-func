@@ -1,0 +1,15 @@
+{
+  "profiles": {
+    "library_email_func": {
+      "commandName": "Project",
+      "commandLineArgs": "--port 7167"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker",
+      "launchUrl": "{Scheme}://{ServiceHost}:{ServicePort}",
+      "containerRunArguments": "--init",
+      "httpPort": 31961,
+      "useSSL": false
+    }
+  }
+}

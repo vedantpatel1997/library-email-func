@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36310.24 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "library-email-func", "library-email-func.csproj", "{D1745C59-261E-413C-A5C7-33DB85B20460}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D1745C59-261E-413C-A5C7-33DB85B20460}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D1745C59-261E-413C-A5C7-33DB85B20460}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D1745C59-261E-413C-A5C7-33DB85B20460}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D1745C59-261E-413C-A5C7-33DB85B20460}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {4B7AB3E3-5AC8-4307-AC93-8FC6269DB17C}
+	EndGlobalSection
+EndGlobal
