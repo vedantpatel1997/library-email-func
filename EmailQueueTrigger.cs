@@ -28,7 +28,7 @@ namespace library_email_func
             try
             {
                 string body = message.Body.ToString();
-                _logger.LogInformation("Received message: {body}", body);
+                //_logger.LogInformation("Received message: {body}", body);
 
                 // Deserialize into EmailRequest
                 var emailRequest = JsonSerializer.Deserialize<EmailRequest>(body);
